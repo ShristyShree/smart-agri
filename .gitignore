@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+
+data/
+models/
+
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.csv
